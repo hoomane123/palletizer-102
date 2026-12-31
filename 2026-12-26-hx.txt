@@ -1,0 +1,62 @@
+    1  course-tools start-server
+    2  history
+    3  dir
+    4  ls -alt
+    5  ls -alt ~/.local/bin
+    6  ls -alt ~/.local/bin/viam
+    7  curl -fL --retry 3 -o ~/.local/bin/viam https://storage.googleapis.com/packages.viam.com/apps/viam-cli/viam-cli-stable-linux-amd64
+    8  ls -alt ~/.local/bin/viam
+    9  file ~/.local/bin/viam
+   10  whoami
+   11  chmod 755 ~/,local/bin/viam
+   12  chmod 755 ~/.local/bin/viam
+   13  ls -alt ~/.local/bin/viam
+   14  viam login
+   15  which course-tools 
+   16  where course-tools
+   17  course-tools setup-machine && source ~/.viam-102-env
+   18  course-tools print-all
+   19  course-tools check-namespace && source ~/.viam-102-env
+   20  course-tools check-names
+   21  course-tools check-names && source ~/.viam-102-env
+   22  course-tools check-exercise 2
+   23  course-tools check-exercise 1
+   24  course-tools check-exercise 3
+   25  course-tools check-exercise 2
+   26  cd ~/exercises/
+   27  ls -alt
+   28  viam module generate --public-namespace "${VIAM_102_NAMESPACE:?run course-tools check-namespace first}" --name "${VIAM_102_MODULE_CHECKED:?run course-tools check-names first}"
+   29  cd "${VIAM_102_MODULE:?run course-tools check-names first}" && ls -a
+   30  course-tools copy-starter-code
+   31  ls -a
+   32  course-tools namespace
+   33  course-tools check-exercise 3
+   34  viam module update
+   35  ls -alt
+   36  ./setup.sh
+   37  ls -alt
+   38  viam module build local
+   39  ls -alt
+   40  ls -alt dist
+   41  ls -alt dist/main
+   42  file dist/main
+   43  viam module upload --version 0.1.0 --platform linux/amd64 --upload dist/archive.tar.gz
+   44  course-tools check-exercise 5
+   45  course-tools check-exercise 4
+   46  viam module reload-local --part-id "$VIAM_102_PART_ID"
+   47  course-tools check-exercise 6
+   48  course-tools check-exercise 5
+   49  course-tools check-exercise 6
+   50  viam module reload-local --part-id "$VIAM_102_PART_ID"
+   51  course-tools check-exercise 7
+   52  viam module reload-local --part-id "$VIAM_102_PART_ID"
+   53  course-tools check-exercise 8
+   54  viam module reload-local --part-id "$VIAM_102_PART_ID"
+   55  course-tools check-exercise 9
+   56  viam module reload-local --part-id "$VIAM_102_PART_ID"
+   57  course-tools setup-github && source ~/.viam-102-env
+   58  viam module build start --version 0.2.0 | tee ~/.viam-102-build.txt
+   59  ## Note to self: I need to run step 10 again with a Github Account - make one.
+   60  hiatory
+   61  history
+   62  history >> 2026-12-26-hx.txt

@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/hoomane123/palletizer-102",
   "description": "Modular generic service: palletizer. By sunnysidedown.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",

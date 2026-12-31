@@ -1,5 +1,4 @@
 # Model sunnysidedown:palletizer-102:palletizer
-
 Packs boxes from the pick-station onto the pallet in a
 configurable pattern.
 
